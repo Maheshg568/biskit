@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@300;400;500;600;700&family=Caveat:wght@400;700&display=swap');
+
+@theme {
+  --font-sans: "Quicksand", ui-sans-serif, system-ui, sans-serif;
+  --font-romantic: "Dancing Script", cursive;
+  --font-handwritten: "Caveat", cursive;
+}
+
+body {
+  @apply font-sans;
+  overflow-x: hidden;
+}
+
+.love-gradient {
+  background: linear-gradient(135deg, #fff5f5 0%, #ffe3e3 100%);
+}
+
+.dark-love-gradient {
+  background: radial-gradient(circle at center, #1a0b0b 0%, #000000 100%);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.romantic-glow {
+  box-shadow: 0 0 20px rgba(255, 182, 193, 0.5);
+}
